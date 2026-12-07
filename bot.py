@@ -14,7 +14,7 @@ from google.genai import types
 
 # ⚠️ Токены прописаны в коде — см. предупреждение ниже
 BOT_TOKEN = os.getenv("BOT_TOKEN", "9029660773:AAEqpneYyBU-GmZ42NBaihzt9_1rfUPyAN4")
-GEMINI_KEY = os.getenv("GEMINI_API_KEY", "AQ.Ab8RN6ILocjow5K-rmVioRSOiQKHA8xYVm9_i2-lwsowMCdiTw")
+GEMINI_KEY = os.getenv("GEMINI_API_KEY", "AQ.Ab8RN6LkFcdM2l2jVH2BUwinud_-8isLmVYtvCsdc8nhxO2Qqg")
 CHANNEL = "@ceetce"
 MODEL = "gemini-2.5-flash"
 HISTORY_LIMIT = 20
